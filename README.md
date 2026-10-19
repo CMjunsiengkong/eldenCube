@@ -6,6 +6,11 @@ You are **the Tarnished Intern**: a clumsy little hero with an oversized sword, 
 
 ---
 
+## Published
+
+Access: https://d376ckm5wji8ku.cloudfront.net/
+Feedback form: https://forms.gle/pdsQBzk9PxRpnoWv7
+
 ## How to play
 
 | Input | Action |
