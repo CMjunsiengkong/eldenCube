@@ -1,6 +1,6 @@
 # Project Plan — The Elden Cube
 
-This plan covers **building and shipping the game only**. The live demo and booth preparation are separate (see `../liveDemo/`).
+This plan covers **building and shipping the game only**. The live demo and booth preparation are separate (see `../live-demo/`).
 
 The work runs in **stages**. Each stage has a goal, tasks and **exit criteria**:
 - A stage is finished only when every exit criterion is met.
